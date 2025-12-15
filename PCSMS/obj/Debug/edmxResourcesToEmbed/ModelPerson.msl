@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="PBASE_1ModelStoreContainer" CdmEntityContainer="PBASE_1Entities">
+    <EntitySetMapping Name="Table_045_PersonInfo">
+      <EntityTypeMapping TypeName="PBASE_1Model.Table_045_PersonInfo">
+        <MappingFragment StoreEntitySet="Table_045_PersonInfo">
+          <ScalarProperty Name="ColumnId" ColumnName="ColumnId" />
+          <ScalarProperty Name="Column00" ColumnName="Column00" />
+          <ScalarProperty Name="Column01" ColumnName="Column01" />
+          <ScalarProperty Name="Column02" ColumnName="Column02" />
+          <ScalarProperty Name="Column03" ColumnName="Column03" />
+          <ScalarProperty Name="Column04" ColumnName="Column04" />
+          <ScalarProperty Name="Column05" ColumnName="Column05" />
+          <ScalarProperty Name="Column06" ColumnName="Column06" />
+          <ScalarProperty Name="Column07" ColumnName="Column07" />
+          <ScalarProperty Name="Column08" ColumnName="Column08" />
+          <ScalarProperty Name="Column09" ColumnName="Column09" />
+          <ScalarProperty Name="Column10" ColumnName="Column10" />
+          <ScalarProperty Name="Column11" ColumnName="Column11" />
+          <ScalarProperty Name="Column12" ColumnName="Column12" />
+          <ScalarProperty Name="Column13" ColumnName="Column13" />
+          <ScalarProperty Name="Column14" ColumnName="Column14" />
+          <ScalarProperty Name="Column15" ColumnName="Column15" />
+          <ScalarProperty Name="Column16" ColumnName="Column16" />
+          <ScalarProperty Name="Column17" ColumnName="Column17" />
+          <ScalarProperty Name="Column18" ColumnName="Column18" />
+          <ScalarProperty Name="Column19" ColumnName="Column19" />
+          <ScalarProperty Name="Column20" ColumnName="Column20" />
+          <ScalarProperty Name="Column21" ColumnName="Column21" />
+          <ScalarProperty Name="Column22" ColumnName="Column22" />
+          <ScalarProperty Name="Column23" ColumnName="Column23" />
+          <ScalarProperty Name="Column24" ColumnName="Column24" />
+          <ScalarProperty Name="Column25" ColumnName="Column25" />
+          <ScalarProperty Name="Column26" ColumnName="Column26" />
+          <ScalarProperty Name="Column27" ColumnName="Column27" />
+          <ScalarProperty Name="Column28" ColumnName="Column28" />
+          <ScalarProperty Name="Column29" ColumnName="Column29" />
+          <ScalarProperty Name="Column30" ColumnName="Column30" />
+          <ScalarProperty Name="Column100" ColumnName="Column100" />
+          <ScalarProperty Name="Column101" ColumnName="Column101" />
+          <ScalarProperty Name="Column102" ColumnName="Column102" />
+          <ScalarProperty Name="Column103" ColumnName="Column103" />
+          <ScalarProperty Name="Column104" ColumnName="Column104" />
+          <ScalarProperty Name="Column105" ColumnName="Column105" />
+          <ScalarProperty Name="Column106" ColumnName="Column106" />
+          <ScalarProperty Name="Column107" ColumnName="Column107" />
+          <ScalarProperty Name="Column108" ColumnName="Column108" />
+          <ScalarProperty Name="Column109" ColumnName="Column109" />
+          <ScalarProperty Name="Column110" ColumnName="Column110" />
+          <ScalarProperty Name="Column111" ColumnName="Column111" />
+          <ScalarProperty Name="Column112" ColumnName="Column112" />
+          <ScalarProperty Name="Column113" ColumnName="Column113" />
+          <ScalarProperty Name="Column114" ColumnName="Column114" />
+          <ScalarProperty Name="Column115" ColumnName="Column115" />
+          <ScalarProperty Name="Column116" ColumnName="Column116" />
+          <ScalarProperty Name="Column117" ColumnName="Column117" />
+          <ScalarProperty Name="Column118" ColumnName="Column118" />
+          <ScalarProperty Name="Column119" ColumnName="Column119" />
+          <ScalarProperty Name="Column120" ColumnName="Column120" />
+          <ScalarProperty Name="Column121" ColumnName="Column121" />
+          <ScalarProperty Name="Column122" ColumnName="Column122" />
+          <ScalarProperty Name="Column123" ColumnName="Column123" />
+          <ScalarProperty Name="Column124" ColumnName="Column124" />
+          <ScalarProperty Name="Column125" ColumnName="Column125" />
+          <ScalarProperty Name="Column126" ColumnName="Column126" />
+          <ScalarProperty Name="Column127" ColumnName="Column127" />
+          <ScalarProperty Name="Column128" ColumnName="Column128" />
+          <ScalarProperty Name="Column129" ColumnName="Column129" />
+          <ScalarProperty Name="Column130" ColumnName="Column130" />
+          <ScalarProperty Name="Column131" ColumnName="Column131" />
+          <ScalarProperty Name="Column132" ColumnName="Column132" />
+          <ScalarProperty Name="Column133" ColumnName="Column133" />
+          <ScalarProperty Name="Column134" ColumnName="Column134" />
+          <ScalarProperty Name="Column135" ColumnName="Column135" />
+          <ScalarProperty Name="Column136" ColumnName="Column136" />
+          <ScalarProperty Name="Column137" ColumnName="Column137" />
+          <ScalarProperty Name="Column138" ColumnName="Column138" />
+          <ScalarProperty Name="Column139" ColumnName="Column139" />
+          <ScalarProperty Name="Column140" ColumnName="Column140" />
+          <ScalarProperty Name="Column141" ColumnName="Column141" />
+          <ScalarProperty Name="Column142" ColumnName="Column142" />
+          <ScalarProperty Name="Column143" ColumnName="Column143" />
+          <ScalarProperty Name="Column144" ColumnName="Column144" />
+          <ScalarProperty Name="Column145" ColumnName="Column145" />
+          <ScalarProperty Name="Column146" ColumnName="Column146" />
+          <ScalarProperty Name="Column147" ColumnName="Column147" />
+          <ScalarProperty Name="Column148" ColumnName="Column148" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Table_045_PersonScope">
+      <EntityTypeMapping TypeName="PBASE_1Model.Table_045_PersonScope">
+        <MappingFragment StoreEntitySet="Table_045_PersonScope">
+          <ScalarProperty Name="Column00" ColumnName="Column00" />
+          <ScalarProperty Name="Column01" ColumnName="Column01" />
+          <ScalarProperty Name="Column02" ColumnName="Column02" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

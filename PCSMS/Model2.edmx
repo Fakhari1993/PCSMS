@@ -1,0 +1,372 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="2.0" xmlns:edmx="http://schemas.microsoft.com/ado/2008/10/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+      <Schema Namespace="PCSMS.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/02/edm/ssdl">
+        <EntityType Name="Table_045_PersonInfo">
+          <Key>
+            <PropertyRef Name="ColumnId" />
+          </Key>
+          <Property Name="ColumnId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Column00" Type="bit" Nullable="false" />
+          <Property Name="Column01" Type="int" Nullable="false" />
+          <Property Name="Column02" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="Column03" Type="bit" Nullable="false" />
+          <Property Name="Column04" Type="nvarchar" MaxLength="50" />
+          <Property Name="Column05" Type="nvarchar" MaxLength="50" />
+          <Property Name="Column06" Type="nvarchar" MaxLength="500" />
+          <Property Name="Column07" Type="nvarchar" MaxLength="50" />
+          <Property Name="Column08" Type="nvarchar" MaxLength="50" />
+          <Property Name="Column09" Type="nvarchar" MaxLength="50" Nullable="false" />
+          <Property Name="Column10" Type="nvarchar" MaxLength="50" />
+          <Property Name="Column11" Type="nvarchar" MaxLength="500" />
+          <Property Name="Column12" Type="bit" Nullable="false" />
+          <Property Name="Column13" Type="nvarchar" MaxLength="10" />
+          <Property Name="Column14" Type="nvarchar" MaxLength="10" />
+          <Property Name="Column15" Type="nvarchar" MaxLength="10" />
+          <Property Name="Column16" Type="nvarchar" MaxLength="10" />
+          <Property Name="Column17" Type="nvarchar" MaxLength="10" />
+          <Property Name="Column18" Type="nvarchar" MaxLength="100" />
+          <Property Name="Column19" Type="nvarchar" MaxLength="11" />
+          <Property Name="Column20" Type="nvarchar" MaxLength="50" />
+          <Property Name="Column21" Type="smallint" />
+          <Property Name="Column22" Type="smallint" />
+          <Property Name="Column23" Type="nvarchar" MaxLength="50" />
+          <Property Name="Column24" Type="smallint" />
+          <Property Name="Column25" Type="nvarchar" MaxLength="100" />
+          <Property Name="Column26" Type="nvarchar" MaxLength="100" />
+          <Property Name="Column27" Type="smallint" />
+          <Property Name="Column28" Type="nvarchar" MaxLength="50" />
+          <Property Name="Column29" Type="int" />
+          <Property Name="Column30" Type="int" />
+          <Property Name="Column100" Type="bit" Nullable="false" />
+          <Property Name="Column101" Type="bit" Nullable="false" />
+          <Property Name="Column102" Type="bit" Nullable="false" />
+          <Property Name="Column103" Type="bit" Nullable="false" />
+          <Property Name="Column104" Type="tinyint" Nullable="false" />
+          <Property Name="Column105" Type="tinyint" Nullable="false" />
+          <Property Name="Column106" Type="tinyint" Nullable="false" />
+          <Property Name="Column107" Type="nvarchar" MaxLength="20" />
+          <Property Name="Column108" Type="bigint" />
+          <Property Name="Column109" Type="nvarchar" MaxLength="20" />
+          <Property Name="Column110" Type="image" />
+          <Property Name="Column111" Type="smallint" />
+          <Property Name="Column112" Type="smallint" />
+          <Property Name="Column113" Type="smallint" />
+          <Property Name="Column114" Type="nvarchar" MaxLength="100" />
+          <Property Name="Column115" Type="smallint" />
+          <Property Name="Column116" Type="nvarchar" MaxLength="50" />
+          <Property Name="Column117" Type="nvarchar" MaxLength="250" />
+          <Property Name="Column118" Type="nvarchar" MaxLength="4" />
+          <Property Name="Column119" Type="smallint" />
+          <Property Name="Column120" Type="nvarchar" MaxLength="100" />
+          <Property Name="Column121" Type="nvarchar" MaxLength="100" />
+          <Property Name="Column122" Type="smallint" />
+          <Property Name="Column123" Type="smallint" />
+          <Property Name="Column124" Type="smallint" />
+          <Property Name="Column125" Type="nvarchar" MaxLength="100" />
+          <Property Name="Column126" Type="nvarchar" MaxLength="100" />
+          <Property Name="Column127" Type="nvarchar" MaxLength="4" />
+          <Property Name="Column128" Type="nvarchar" MaxLength="4" />
+          <Property Name="Column129" Type="nvarchar" MaxLength="50" />
+          <Property Name="Column130" Type="nvarchar" MaxLength="16" />
+          <Property Name="Column131" Type="smallint" />
+          <Property Name="Column132" Type="smallint" />
+          <Property Name="Column133" Type="bigint" Nullable="false" />
+          <Property Name="Column134" Type="bit" Nullable="false" />
+          <Property Name="Column135" Type="bit" Nullable="false" />
+          <Property Name="Column136" Type="int" />
+          <Property Name="Column137" Type="nvarchar" MaxLength="10" />
+          <Property Name="Column138" Type="nvarchar" MaxLength="100" />
+          <Property Name="Column139" Type="bit" Nullable="false" />
+          <Property Name="Column140" Type="smallint" Nullable="false" />
+          <Property Name="Column141" Type="nvarchar" MaxLength="50" />
+          <Property Name="Column142" Type="nvarchar" MaxLength="50" />
+          <Property Name="Column143" Type="float" />
+          <Property Name="Column144" Type="int" />
+          <Property Name="Column145" Type="int" />
+          <Property Name="Column146" Type="int" />
+          <Property Name="Column147" Type="bit" />
+          <Property Name="Column148" Type="nvarchar" MaxLength="50" />
+        </EntityType>
+        <EntityType Name="Table_045_PersonScope">
+          <Key>
+            <PropertyRef Name="Column00" />
+          </Key>
+          <Property Name="Column00" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Column01" Type="int" Nullable="false" />
+          <Property Name="Column02" Type="smallint" Nullable="false" />
+        </EntityType>
+        <Association Name="FK_Table_045_PersonScope_Table_045_PersonInfo">
+          <End Role="Table_045_PersonInfo" Type="Self.Table_045_PersonInfo" Multiplicity="1">
+            <OnDelete Action="Cascade" />
+          </End>
+          <End Role="Table_045_PersonScope" Type="Self.Table_045_PersonScope" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Table_045_PersonInfo">
+              <PropertyRef Name="ColumnId" />
+            </Principal>
+            <Dependent Role="Table_045_PersonScope">
+              <PropertyRef Name="Column01" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="PCSMSStoreContainer">
+          <EntitySet Name="Table_045_PersonInfo" EntityType="Self.Table_045_PersonInfo" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Table_045_PersonScope" EntityType="Self.Table_045_PersonScope" Schema="dbo" store:Type="Tables" />
+          <AssociationSet Name="FK_Table_045_PersonScope_Table_045_PersonInfo" Association="Self.FK_Table_045_PersonScope_Table_045_PersonInfo">
+            <End Role="Table_045_PersonInfo" EntitySet="Table_045_PersonInfo" />
+            <End Role="Table_045_PersonScope" EntitySet="Table_045_PersonScope" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="PCSMS" Alias="Self" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
+        <EntityType Name="Table_045_PersonInfo">
+          <Key>
+            <PropertyRef Name="ColumnId" />
+          </Key>
+          <Property Name="ColumnId" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Column00" Type="Boolean" Nullable="false" />
+          <Property Name="Column01" Type="Int32" Nullable="false" />
+          <Property Name="Column02" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="Column03" Type="Boolean" Nullable="false" />
+          <Property Name="Column04" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Column05" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Column06" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+          <Property Name="Column07" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Column08" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Column09" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="Column10" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Column11" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+          <Property Name="Column12" Type="Boolean" Nullable="false" />
+          <Property Name="Column13" Type="String" MaxLength="10" FixedLength="false" Unicode="true" />
+          <Property Name="Column14" Type="String" MaxLength="10" FixedLength="false" Unicode="true" />
+          <Property Name="Column15" Type="String" MaxLength="10" FixedLength="false" Unicode="true" />
+          <Property Name="Column16" Type="String" MaxLength="10" FixedLength="false" Unicode="true" />
+          <Property Name="Column17" Type="String" MaxLength="10" FixedLength="false" Unicode="true" />
+          <Property Name="Column18" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Column19" Type="String" MaxLength="11" FixedLength="false" Unicode="true" />
+          <Property Name="Column20" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Column21" Type="Int16" />
+          <Property Name="Column22" Type="Int16" />
+          <Property Name="Column23" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Column24" Type="Int16" />
+          <Property Name="Column25" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Column26" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Column27" Type="Int16" />
+          <Property Name="Column28" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Column29" Type="Int32" />
+          <Property Name="Column30" Type="Int32" />
+          <Property Name="Column100" Type="Boolean" Nullable="false" />
+          <Property Name="Column101" Type="Boolean" Nullable="false" />
+          <Property Name="Column102" Type="Boolean" Nullable="false" />
+          <Property Name="Column103" Type="Boolean" Nullable="false" />
+          <Property Name="Column104" Type="Byte" Nullable="false" />
+          <Property Name="Column105" Type="Byte" Nullable="false" />
+          <Property Name="Column106" Type="Byte" Nullable="false" />
+          <Property Name="Column107" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+          <Property Name="Column108" Type="Int64" />
+          <Property Name="Column109" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+          <Property Name="Column110" Type="Binary" MaxLength="Max" FixedLength="false" />
+          <Property Name="Column111" Type="Int16" />
+          <Property Name="Column112" Type="Int16" />
+          <Property Name="Column113" Type="Int16" />
+          <Property Name="Column114" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Column115" Type="Int16" />
+          <Property Name="Column116" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Column117" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+          <Property Name="Column118" Type="String" MaxLength="4" FixedLength="false" Unicode="true" />
+          <Property Name="Column119" Type="Int16" />
+          <Property Name="Column120" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Column121" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Column122" Type="Int16" />
+          <Property Name="Column123" Type="Int16" />
+          <Property Name="Column124" Type="Int16" />
+          <Property Name="Column125" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Column126" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Column127" Type="String" MaxLength="4" FixedLength="false" Unicode="true" />
+          <Property Name="Column128" Type="String" MaxLength="4" FixedLength="false" Unicode="true" />
+          <Property Name="Column129" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Column130" Type="String" MaxLength="16" FixedLength="false" Unicode="true" />
+          <Property Name="Column131" Type="Int16" />
+          <Property Name="Column132" Type="Int16" />
+          <Property Name="Column133" Type="Int64" Nullable="false" />
+          <Property Name="Column134" Type="Boolean" Nullable="false" />
+          <Property Name="Column135" Type="Boolean" Nullable="false" />
+          <Property Name="Column136" Type="Int32" />
+          <Property Name="Column137" Type="String" MaxLength="10" FixedLength="false" Unicode="true" />
+          <Property Name="Column138" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Column139" Type="Boolean" Nullable="false" />
+          <Property Name="Column140" Type="Int16" Nullable="false" />
+          <Property Name="Column141" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Column142" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Column143" Type="Double" />
+          <Property Name="Column144" Type="Int32" />
+          <Property Name="Column145" Type="Int32" />
+          <Property Name="Column146" Type="Int32" />
+          <Property Name="Column147" Type="Boolean" />
+          <Property Name="Column148" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <NavigationProperty Name="Table_045_PersonScope" Relationship="Self.FK_Table_045_PersonScope_Table_045_PersonInfo" FromRole="Table_045_PersonInfo" ToRole="Table_045_PersonScope" />
+        </EntityType>
+        <EntityType Name="Table_045_PersonScope">
+          <Key>
+            <PropertyRef Name="Column00" />
+          </Key>
+          <Property Name="Column00" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Column01" Type="Int32" Nullable="false" />
+          <Property Name="Column02" Type="Int16" Nullable="false" />
+          <NavigationProperty Name="Table_045_PersonInfo" Relationship="Self.FK_Table_045_PersonScope_Table_045_PersonInfo" FromRole="Table_045_PersonScope" ToRole="Table_045_PersonInfo" />
+        </EntityType>
+        <Association Name="FK_Table_045_PersonScope_Table_045_PersonInfo">
+          <End Role="Table_045_PersonInfo" Type="Self.Table_045_PersonInfo" Multiplicity="1">
+            <OnDelete Action="Cascade" />
+          </End>
+          <End Role="Table_045_PersonScope" Type="Self.Table_045_PersonScope" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Table_045_PersonInfo">
+              <PropertyRef Name="ColumnId" />
+            </Principal>
+            <Dependent Role="Table_045_PersonScope">
+              <PropertyRef Name="Column01" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="PBASE_1Entities1" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="Table_045_PersonInfo" EntityType="Self.Table_045_PersonInfo" />
+          <EntitySet Name="Table_045_PersonScope" EntityType="Self.Table_045_PersonScope" />
+          <AssociationSet Name="FK_Table_045_PersonScope_Table_045_PersonInfo" Association="Self.FK_Table_045_PersonScope_Table_045_PersonInfo">
+            <End Role="Table_045_PersonInfo" EntitySet="Table_045_PersonInfo" />
+            <End Role="Table_045_PersonScope" EntitySet="Table_045_PersonScope" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2008/09/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="PCSMSStoreContainer" CdmEntityContainer="PBASE_1Entities1">
+          <EntitySetMapping Name="Table_045_PersonInfo">
+            <EntityTypeMapping TypeName="PCSMS.Table_045_PersonInfo">
+              <MappingFragment StoreEntitySet="Table_045_PersonInfo">
+                <ScalarProperty Name="ColumnId" ColumnName="ColumnId" />
+                <ScalarProperty Name="Column00" ColumnName="Column00" />
+                <ScalarProperty Name="Column01" ColumnName="Column01" />
+                <ScalarProperty Name="Column02" ColumnName="Column02" />
+                <ScalarProperty Name="Column03" ColumnName="Column03" />
+                <ScalarProperty Name="Column04" ColumnName="Column04" />
+                <ScalarProperty Name="Column05" ColumnName="Column05" />
+                <ScalarProperty Name="Column06" ColumnName="Column06" />
+                <ScalarProperty Name="Column07" ColumnName="Column07" />
+                <ScalarProperty Name="Column08" ColumnName="Column08" />
+                <ScalarProperty Name="Column09" ColumnName="Column09" />
+                <ScalarProperty Name="Column10" ColumnName="Column10" />
+                <ScalarProperty Name="Column11" ColumnName="Column11" />
+                <ScalarProperty Name="Column12" ColumnName="Column12" />
+                <ScalarProperty Name="Column13" ColumnName="Column13" />
+                <ScalarProperty Name="Column14" ColumnName="Column14" />
+                <ScalarProperty Name="Column15" ColumnName="Column15" />
+                <ScalarProperty Name="Column16" ColumnName="Column16" />
+                <ScalarProperty Name="Column17" ColumnName="Column17" />
+                <ScalarProperty Name="Column18" ColumnName="Column18" />
+                <ScalarProperty Name="Column19" ColumnName="Column19" />
+                <ScalarProperty Name="Column20" ColumnName="Column20" />
+                <ScalarProperty Name="Column21" ColumnName="Column21" />
+                <ScalarProperty Name="Column22" ColumnName="Column22" />
+                <ScalarProperty Name="Column23" ColumnName="Column23" />
+                <ScalarProperty Name="Column24" ColumnName="Column24" />
+                <ScalarProperty Name="Column25" ColumnName="Column25" />
+                <ScalarProperty Name="Column26" ColumnName="Column26" />
+                <ScalarProperty Name="Column27" ColumnName="Column27" />
+                <ScalarProperty Name="Column28" ColumnName="Column28" />
+                <ScalarProperty Name="Column29" ColumnName="Column29" />
+                <ScalarProperty Name="Column30" ColumnName="Column30" />
+                <ScalarProperty Name="Column100" ColumnName="Column100" />
+                <ScalarProperty Name="Column101" ColumnName="Column101" />
+                <ScalarProperty Name="Column102" ColumnName="Column102" />
+                <ScalarProperty Name="Column103" ColumnName="Column103" />
+                <ScalarProperty Name="Column104" ColumnName="Column104" />
+                <ScalarProperty Name="Column105" ColumnName="Column105" />
+                <ScalarProperty Name="Column106" ColumnName="Column106" />
+                <ScalarProperty Name="Column107" ColumnName="Column107" />
+                <ScalarProperty Name="Column108" ColumnName="Column108" />
+                <ScalarProperty Name="Column109" ColumnName="Column109" />
+                <ScalarProperty Name="Column110" ColumnName="Column110" />
+                <ScalarProperty Name="Column111" ColumnName="Column111" />
+                <ScalarProperty Name="Column112" ColumnName="Column112" />
+                <ScalarProperty Name="Column113" ColumnName="Column113" />
+                <ScalarProperty Name="Column114" ColumnName="Column114" />
+                <ScalarProperty Name="Column115" ColumnName="Column115" />
+                <ScalarProperty Name="Column116" ColumnName="Column116" />
+                <ScalarProperty Name="Column117" ColumnName="Column117" />
+                <ScalarProperty Name="Column118" ColumnName="Column118" />
+                <ScalarProperty Name="Column119" ColumnName="Column119" />
+                <ScalarProperty Name="Column120" ColumnName="Column120" />
+                <ScalarProperty Name="Column121" ColumnName="Column121" />
+                <ScalarProperty Name="Column122" ColumnName="Column122" />
+                <ScalarProperty Name="Column123" ColumnName="Column123" />
+                <ScalarProperty Name="Column124" ColumnName="Column124" />
+                <ScalarProperty Name="Column125" ColumnName="Column125" />
+                <ScalarProperty Name="Column126" ColumnName="Column126" />
+                <ScalarProperty Name="Column127" ColumnName="Column127" />
+                <ScalarProperty Name="Column128" ColumnName="Column128" />
+                <ScalarProperty Name="Column129" ColumnName="Column129" />
+                <ScalarProperty Name="Column130" ColumnName="Column130" />
+                <ScalarProperty Name="Column131" ColumnName="Column131" />
+                <ScalarProperty Name="Column132" ColumnName="Column132" />
+                <ScalarProperty Name="Column133" ColumnName="Column133" />
+                <ScalarProperty Name="Column134" ColumnName="Column134" />
+                <ScalarProperty Name="Column135" ColumnName="Column135" />
+                <ScalarProperty Name="Column136" ColumnName="Column136" />
+                <ScalarProperty Name="Column137" ColumnName="Column137" />
+                <ScalarProperty Name="Column138" ColumnName="Column138" />
+                <ScalarProperty Name="Column139" ColumnName="Column139" />
+                <ScalarProperty Name="Column140" ColumnName="Column140" />
+                <ScalarProperty Name="Column141" ColumnName="Column141" />
+                <ScalarProperty Name="Column142" ColumnName="Column142" />
+                <ScalarProperty Name="Column143" ColumnName="Column143" />
+                <ScalarProperty Name="Column144" ColumnName="Column144" />
+                <ScalarProperty Name="Column145" ColumnName="Column145" />
+                <ScalarProperty Name="Column146" ColumnName="Column146" />
+                <ScalarProperty Name="Column147" ColumnName="Column147" />
+                <ScalarProperty Name="Column148" ColumnName="Column148" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Table_045_PersonScope">
+            <EntityTypeMapping TypeName="PCSMS.Table_045_PersonScope">
+              <MappingFragment StoreEntitySet="Table_045_PersonScope">
+                <ScalarProperty Name="Column00" ColumnName="Column00" />
+                <ScalarProperty Name="Column01" ColumnName="Column01" />
+                <ScalarProperty Name="Column02" ColumnName="Column02" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2008/10/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="false" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="true" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="None" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

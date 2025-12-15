@@ -1,0 +1,121 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="PCSMS.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/02/edm/ssdl">
+  <EntityType Name="Attach">
+    <Key>
+      <PropertyRef Name="attachId" />
+    </Key>
+    <Property Name="attachId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="attachname" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="attachtitle" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="TelephoneNumber" Type="nvarchar" MaxLength="70" Nullable="false" />
+    <Property Name="MainId" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Main">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="TitleId" Type="tinyint" Nullable="false" />
+    <Property Name="PriorityId" Type="tinyint" Nullable="false" />
+    <Property Name="CustomerId" Type="int" Nullable="false" />
+    <Property Name="Description" Type="nvarchar(max)" />
+    <Property Name="Telephonenumber" Type="nvarchar" MaxLength="30" Nullable="false" />
+    <Property Name="RemindersToCall" Type="bit" />
+    <Property Name="ReminderDate" Type="nvarchar" MaxLength="10" />
+    <Property Name="DateRegistration" Type="nvarchar" MaxLength="10" Nullable="false" />
+    <Property Name="RegistredUser" Type="nvarchar" MaxLength="50" />
+    <Property Name="StatusId" Type="tinyint" />
+  </EntityType>
+  <EntityType Name="Priority">
+    <Key>
+      <PropertyRef Name="PriorityId" />
+    </Key>
+    <Property Name="PriorityId" Type="tinyint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="PriorityTitle" Type="nvarchar" MaxLength="100" Nullable="false" />
+  </EntityType>
+  <EntityType Name="StatusCustomer">
+    <Key>
+      <PropertyRef Name="StatusId" />
+    </Key>
+    <Property Name="StatusId" Type="tinyint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="StatusName" Type="nvarchar" MaxLength="20" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Title">
+    <Key>
+      <PropertyRef Name="TitleID" />
+    </Key>
+    <Property Name="TitleID" Type="tinyint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="TitleName" Type="nvarchar" MaxLength="80" Nullable="false" />
+  </EntityType>
+  <Association Name="FK_Attach_Main">
+    <End Role="Main" Type="Self.Main" Multiplicity="1" />
+    <End Role="Attach" Type="Self.Attach" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Main">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Attach">
+        <PropertyRef Name="MainId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Main_Priority">
+    <End Role="Priority" Type="Self.Priority" Multiplicity="1" />
+    <End Role="Main" Type="Self.Main" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Priority">
+        <PropertyRef Name="PriorityId" />
+      </Principal>
+      <Dependent Role="Main">
+        <PropertyRef Name="PriorityId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Main_StatusCustomer">
+    <End Role="StatusCustomer" Type="Self.StatusCustomer" Multiplicity="0..1" />
+    <End Role="Main" Type="Self.Main" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="StatusCustomer">
+        <PropertyRef Name="StatusId" />
+      </Principal>
+      <Dependent Role="Main">
+        <PropertyRef Name="StatusId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Main_Title">
+    <End Role="Title" Type="Self.Title" Multiplicity="1" />
+    <End Role="Main" Type="Self.Main" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Title">
+        <PropertyRef Name="TitleID" />
+      </Principal>
+      <Dependent Role="Main">
+        <PropertyRef Name="TitleId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="PCSMSStoreContainer">
+    <EntitySet Name="Attach" EntityType="Self.Attach" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Main" EntityType="Self.Main" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Priority" EntityType="Self.Priority" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="StatusCustomer" EntityType="Self.StatusCustomer" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Title" EntityType="Self.Title" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK_Attach_Main" Association="Self.FK_Attach_Main">
+      <End Role="Main" EntitySet="Main" />
+      <End Role="Attach" EntitySet="Attach" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Main_Priority" Association="Self.FK_Main_Priority">
+      <End Role="Priority" EntitySet="Priority" />
+      <End Role="Main" EntitySet="Main" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Main_StatusCustomer" Association="Self.FK_Main_StatusCustomer">
+      <End Role="StatusCustomer" EntitySet="StatusCustomer" />
+      <End Role="Main" EntitySet="Main" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Main_Title" Association="Self.FK_Main_Title">
+      <End Role="Title" EntitySet="Title" />
+      <End Role="Main" EntitySet="Main" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

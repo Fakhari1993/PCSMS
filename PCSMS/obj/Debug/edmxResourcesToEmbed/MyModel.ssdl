@@ -1,0 +1,193 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="PCSMS.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/02/edm/ssdl">
+  <EntityType Name="Attach">
+    <Key>
+      <PropertyRef Name="attachId" />
+    </Key>
+    <Property Name="attachId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="attachname" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="attachtitle" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="TelephoneNumber" Type="nvarchar" MaxLength="70" Nullable="false" />
+    <Property Name="CustomerId" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Main">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="TitleId" Type="tinyint" Nullable="false" />
+    <Property Name="PriorityId" Type="tinyint" Nullable="false" />
+    <Property Name="CustomerId" Type="int" Nullable="false" />
+    <Property Name="Telephonenumber" Type="nvarchar" MaxLength="30" Nullable="false" />
+    <Property Name="Description" Type="nvarchar(max)" />
+    <Property Name="RemindersToCall" Type="bit" />
+    <Property Name="ReminderDate" Type="datetime" />
+    <Property Name="DateRegistration" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Priority">
+    <Key>
+      <PropertyRef Name="PriorityId" />
+    </Key>
+    <Property Name="PriorityId" Type="tinyint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="PriorityTitle" Type="nvarchar" MaxLength="100" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Table_045_PersonInfo">
+    <Key>
+      <PropertyRef Name="ColumnId" />
+    </Key>
+    <Property Name="ColumnId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Column00" Type="bit" Nullable="false" />
+    <Property Name="Column01" Type="int" Nullable="false" />
+    <Property Name="Column02" Type="nvarchar" MaxLength="100" Nullable="false" />
+    <Property Name="Column03" Type="bit" Nullable="false" />
+    <Property Name="Column04" Type="nvarchar" MaxLength="50" />
+    <Property Name="Column05" Type="nvarchar" MaxLength="50" />
+    <Property Name="Column06" Type="nvarchar" MaxLength="500" />
+    <Property Name="Column07" Type="nvarchar" MaxLength="50" />
+    <Property Name="Column08" Type="nvarchar" MaxLength="50" />
+    <Property Name="Column09" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Column10" Type="nvarchar" MaxLength="50" />
+    <Property Name="Column11" Type="nvarchar" MaxLength="500" />
+    <Property Name="Column12" Type="bit" Nullable="false" />
+    <Property Name="Column13" Type="nvarchar" MaxLength="10" />
+    <Property Name="Column14" Type="nvarchar" MaxLength="10" />
+    <Property Name="Column15" Type="nvarchar" MaxLength="10" />
+    <Property Name="Column16" Type="nvarchar" MaxLength="10" />
+    <Property Name="Column17" Type="nvarchar" MaxLength="10" />
+    <Property Name="Column18" Type="nvarchar" MaxLength="100" />
+    <Property Name="Column19" Type="nvarchar" MaxLength="11" />
+    <Property Name="Column20" Type="nvarchar" MaxLength="50" />
+    <Property Name="Column21" Type="smallint" />
+    <Property Name="Column22" Type="smallint" />
+    <Property Name="Column23" Type="nvarchar" MaxLength="50" />
+    <Property Name="Column24" Type="smallint" />
+    <Property Name="Column25" Type="nvarchar" MaxLength="100" />
+    <Property Name="Column26" Type="nvarchar" MaxLength="100" />
+    <Property Name="Column27" Type="smallint" />
+    <Property Name="Column28" Type="nvarchar" MaxLength="50" />
+    <Property Name="Column29" Type="int" />
+    <Property Name="Column30" Type="int" />
+    <Property Name="Column100" Type="bit" Nullable="false" />
+    <Property Name="Column101" Type="bit" Nullable="false" />
+    <Property Name="Column102" Type="bit" Nullable="false" />
+    <Property Name="Column103" Type="bit" Nullable="false" />
+    <Property Name="Column104" Type="tinyint" Nullable="false" />
+    <Property Name="Column105" Type="tinyint" Nullable="false" />
+    <Property Name="Column106" Type="tinyint" Nullable="false" />
+    <Property Name="Column107" Type="nvarchar" MaxLength="20" />
+    <Property Name="Column108" Type="bigint" />
+    <Property Name="Column109" Type="nvarchar" MaxLength="20" />
+    <Property Name="Column110" Type="image" />
+    <Property Name="Column111" Type="smallint" />
+    <Property Name="Column112" Type="smallint" />
+    <Property Name="Column113" Type="smallint" />
+    <Property Name="Column114" Type="nvarchar" MaxLength="100" />
+    <Property Name="Column115" Type="smallint" />
+    <Property Name="Column116" Type="nvarchar" MaxLength="50" />
+    <Property Name="Column117" Type="nvarchar" MaxLength="250" />
+    <Property Name="Column118" Type="nvarchar" MaxLength="4" />
+    <Property Name="Column119" Type="smallint" />
+    <Property Name="Column120" Type="nvarchar" MaxLength="100" />
+    <Property Name="Column121" Type="nvarchar" MaxLength="100" />
+    <Property Name="Column122" Type="smallint" />
+    <Property Name="Column123" Type="smallint" />
+    <Property Name="Column124" Type="smallint" />
+    <Property Name="Column125" Type="nvarchar" MaxLength="100" />
+    <Property Name="Column126" Type="nvarchar" MaxLength="100" />
+    <Property Name="Column127" Type="nvarchar" MaxLength="4" />
+    <Property Name="Column128" Type="nvarchar" MaxLength="4" />
+    <Property Name="Column129" Type="nvarchar" MaxLength="50" />
+    <Property Name="Column130" Type="nvarchar" MaxLength="16" />
+    <Property Name="Column131" Type="smallint" />
+    <Property Name="Column132" Type="smallint" />
+    <Property Name="Column133" Type="bigint" Nullable="false" />
+    <Property Name="Column134" Type="bit" Nullable="false" />
+    <Property Name="Column135" Type="bit" Nullable="false" />
+    <Property Name="Column136" Type="int" />
+    <Property Name="Column137" Type="nvarchar" MaxLength="10" />
+    <Property Name="Column138" Type="nvarchar" MaxLength="100" />
+    <Property Name="Column139" Type="bit" Nullable="false" />
+    <Property Name="Column140" Type="smallint" Nullable="false" />
+    <Property Name="Column141" Type="nvarchar" MaxLength="50" />
+    <Property Name="Column142" Type="nvarchar" MaxLength="50" />
+    <Property Name="Column143" Type="float" />
+    <Property Name="Column144" Type="int" />
+    <Property Name="Column145" Type="int" />
+    <Property Name="Column146" Type="int" />
+    <Property Name="Column147" Type="bit" />
+    <Property Name="Column148" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="Table_045_PersonScope">
+    <Key>
+      <PropertyRef Name="Column00" />
+    </Key>
+    <Property Name="Column00" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Column01" Type="int" Nullable="false" />
+    <Property Name="Column02" Type="smallint" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Title">
+    <Key>
+      <PropertyRef Name="TitleID" />
+    </Key>
+    <Property Name="TitleID" Type="tinyint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="TitleName" Type="nvarchar" MaxLength="80" Nullable="false" />
+  </EntityType>
+  <Association Name="FK_Main_Priority">
+    <End Role="Priority" Type="Self.Priority" Multiplicity="1" />
+    <End Role="Main" Type="Self.Main" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Priority">
+        <PropertyRef Name="PriorityId" />
+      </Principal>
+      <Dependent Role="Main">
+        <PropertyRef Name="PriorityId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Main_Title">
+    <End Role="Title" Type="Self.Title" Multiplicity="1" />
+    <End Role="Main" Type="Self.Main" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Title">
+        <PropertyRef Name="TitleID" />
+      </Principal>
+      <Dependent Role="Main">
+        <PropertyRef Name="TitleId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Table_045_PersonScope_Table_045_PersonInfo">
+    <End Role="Table_045_PersonInfo" Type="Self.Table_045_PersonInfo" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="Table_045_PersonScope" Type="Self.Table_045_PersonScope" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Table_045_PersonInfo">
+        <PropertyRef Name="ColumnId" />
+      </Principal>
+      <Dependent Role="Table_045_PersonScope">
+        <PropertyRef Name="Column01" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="PCSMSStoreContainer">
+    <EntitySet Name="Attach" EntityType="Self.Attach" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Main" EntityType="Self.Main" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Priority" EntityType="Self.Priority" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Table_045_PersonInfo" EntityType="Self.Table_045_PersonInfo" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Table_045_PersonScope" EntityType="Self.Table_045_PersonScope" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Title" EntityType="Self.Title" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK_Main_Priority" Association="Self.FK_Main_Priority">
+      <End Role="Priority" EntitySet="Priority" />
+      <End Role="Main" EntitySet="Main" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Main_Title" Association="Self.FK_Main_Title">
+      <End Role="Title" EntitySet="Title" />
+      <End Role="Main" EntitySet="Main" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Table_045_PersonScope_Table_045_PersonInfo" Association="Self.FK_Table_045_PersonScope_Table_045_PersonInfo">
+      <End Role="Table_045_PersonInfo" EntitySet="Table_045_PersonInfo" />
+      <End Role="Table_045_PersonScope" EntitySet="Table_045_PersonScope" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>
